@@ -959,6 +959,18 @@ https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
 https://srv3.zcast.com.br/yeeaahdois/yeeaahdois/playlist.m3u8
 #EXTINF:-1 group-title="Canais de TV",Z Nation
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876018/hls/master.m3u8?ads.xumo_channelId=88876018
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cine Comédia
+https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 group-title="Canais de TV",Nick Jr. Club Pluto BR
+https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
+#EXTINF:-1 group-title="Canais de TV",1001 Noites
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 group-title="Canais de TV",Primer TV
+http://200.194.238.229:8383/live/primer/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",Canal Sete
+http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",A Batalha de San Pietro
 https://archive.org/download/battle_of_san_pietro/battle_of_san_pietro_512kb.mp4
 #EXTINF:-1 group-title="Filmes e Séries",A Bela de Memphis
@@ -989,6 +1001,8 @@ https://archive.org/download/BlueSteel/BlueSteel.mp4
 https://archive.org/download/farewell_to_arms/farewell_to_arms.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Adolescentes do Espaço Sideral
 https://archive.org/download/TeenagersFromOuterSpace/TeenagersFromOuterSpace.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Alô, Alô, Carnaval
+https://archive.org/download/AlAllCarnavalAdemarGonzaga1936Comodia/Al%C3%B4%2C%20Al%C3%B4%2C%20Carnaval%20%28Ademar%20Gonzaga%2C%201936%2C%20Com%C3%A9dia%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",As Musaranhas Assassinas
 https://archive.org/download/thekillershrews1959scifihorror/The%20Killer%20Shrews%20%281959%29%20SCI-FI%20HORROR.mp4
 #EXTINF:-1 group-title="Filmes e Séries",As Viagens de Gulliver
@@ -997,6 +1011,10 @@ https://archive.org/download/gullivers-travels-1939-full-movie/Gulliver%27s%20Tr
 https://archive.org/download/Killers_from_Space_1954/Killers_from_Space_1954.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Atormentado
 https://archive.org/download/Tormented_861/MoviePowderPresentsTormented.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Brasilianas
+https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Carnaval no Fogo
+https://archive.org/download/CarnavalNoFogoWatsonMacedo1949/Carnaval%20no%20fogo%20%28Watson%20Macedo%2C%201949%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Carnival of Souls
 https://archive.org/download/CarnivalOfSouls1962/Carnival_of_Souls.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Charada
@@ -1031,6 +1049,8 @@ https://archive.org/download/horror-express-1972_20250930/Horror%20Express%20%28
 https://archive.org/download/made_for_each_other_film/made_for_each_other.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Foguete X-M
 https://archive.org/download/rocketship.-x-m.-1950/Rocketship%20X-M%20%281950%29/mp4/Rocketship.X-M.1950.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Ganga Bruta
+https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",House on Haunted Hill
 https://archive.org/download/the-house-on-haunted-hill/The%20House%20On%20Haunted%20Hill.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Irene, a Teimosa
@@ -1041,6 +1061,10 @@ https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",João e o Pé de Feijão
 https://archive.org/download/jack-and-the-beanstalk-1952/Jack%20and%20the%20Beanstalk%20%281952%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Lagoa Santa
+https://archive.org/download/modulo-19-lagoa-santa-1937-ince/M%C3%B3dulo%2019%20-%20Lagoa%20Santa%20%281937%2C%20INCE%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Limite
+https://archive.org/download/limitemariopeixoto1931/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",Lucas TV
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",McLintock!
@@ -1063,6 +1087,8 @@ https://archive.org/download/royal_wedding/royal_wedding.mp4
 https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Cadáver Desaparece
 https://archive.org/download/the-corpse-vanishes-1942/The%20Corpse%20Vanishes%20%281942%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Café — História e Penetração no Brasil
+https://archive.org/download/modulo-19-o-cafe-historia-e-penetracao-no-brasil-1958-ince/M%C3%B3dulo%2019%20-%20O%20caf%C3%A9%20-%20Hist%C3%B3ria%20e%20Penetra%C3%A7%C3%A3o%20no%20Brasil%20%281958%2C%20INCE%29.ia.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Capitão Kidd
 https://archive.org/download/CaptainKidd_/CaptainKidd.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Castelo do Pesadelo
@@ -1075,6 +1101,10 @@ https://archive.org/download/TheBrainThatWouldNotDie1962/TheBrainThatWouldNotDie
 https://archive.org/download/the-circus-1928_202503/The%20Circus%201928.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Corcunda de Notre Dame
 https://archive.org/download/the-hunchback-of-notre-dame-1923/The%20Hunchback%20of%20Notre%20Dame%20%281923%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Descobrimento do Brasil
+https://archive.org/download/o-descobrimento-do-brasil-1937/O_Descobrimento_do_Brasil_%281937%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Ébrio
+https://archive.org/download/ObrioGildaAbreu1946Drama/O%20%C3%89brio%20%28Gilda%20Abreu%2C%201946%2C%20Drama%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Encouraçado Potemkin
 https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Estranho
@@ -1101,6 +1131,8 @@ https://archive.org/download/the_inspector_general/the_inspector_general.mp4
 https://archive.org/download/the-thief-of-bagdad-1924/The%20Thief%20of%20Bagdad%20%281924%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Livro da Selva
 https://archive.org/download/JungleBook/Jungle_Book.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Marinheiro de Água Doce
+https://archive.org/download/SteamboatBillJr_201411/Steamboat-Bill-Jr-v2.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Médico e o Monstro
 https://archive.org/download/dr_jekyll_and_mr_hyde/Dr.Jekyll.and.Mr.Hyde.1920.720p.BluRay.FLAC.x264-HaB.mp4
 #EXTINF:-1 group-title="Filmes e Séries",O Monstro Louco
@@ -1149,6 +1181,10 @@ https://archive.org/download/RobinHood1922_201406/Robin-Hood-v2.mp4
 https://run-rt-br.otteravision.com/run/rt_br/rt_br.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",Runtime Romance
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",Sangue Mineiro
+https://archive.org/download/sangue-mineiro-humberto-mauro-1929/Sangue%20mineiro%20%28Humberto%20Mauro%2C%201929%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",São Paulo, a Sinfonia da Metrópole
+https://archive.org/download/SaoPauloASinfoniaDaMetropoleRudolfRexLustigEAdalbertoKemeny1929Documentario/S%C3%A3o%20Paulo%2C%20A%20Sinfonia%20da%20Metr%C3%B3pole%20%28Rudolf%20Rex%20Lustig%20e%20Adalberto%20Kemeny%2C%201929%2C%20Document%C3%A1rio%29.mp4
 #EXTINF:-1 group-title="Filmes e Séries",SBC Pipoca
 https://video01.brascast.com/d8e52626/d8e52626/playlist.m3u8
 #EXTINF:-1 group-title="Filmes e Séries",SBC Studios

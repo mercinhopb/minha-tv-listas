@@ -1211,3 +1211,11 @@ https://archive.org/download/ATripToTheMoon20Fps/TripToTheMoon20Fps.mp4
 https://archive.org/download/White_Zombie_1932/White_Zombie.mp4
 #EXTINF:-1 group-title="Rádio",Rádio Alvorada do Sertão
 https://stm25.xcast.com.br:9524/
+#EXTINF:-1 group-title="Canais de TV",TV Assembleia RN
+https://video01.logicahost.com.br/assembleiarn/assembleiarn/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Max
+https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",SBT Interior
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV NBN
+https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8

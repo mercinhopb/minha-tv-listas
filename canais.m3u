@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Meus Canais",TV Vitrine
-https://raw.githubusercontent.com/mercinhopb/minha-tv-listas/main/vitrine-passa-canal.mp4
+https://raw.githubusercontent.com/mercinhopb/minha-tv-listas/main/tv-vitrine/tv-vitrine.m3u8
 #EXTINF:-1 group-title="Meus Canais",Duck Channel
 https://playout.vidiyo.com/api/v1/streams/a4f7ab7d1d698a3f66cfeb2d11e91552c58f000edb958d5d8c774ae6878a547f/master.m3u8
 #EXTINF:-1 group-title="Canais de TV",SBT

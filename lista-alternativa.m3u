@@ -1,0 +1,445 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/globosp.png" group-title="Canais de TV",Globo
+http://31.43.191.125:8080/restream/restream/4865
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/amc.png" group-title="Canais de TV",AMC
+http://31.43.191.125:8080/restream/restream/4830
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/animalplanet.png" group-title="Canais de TV",Animal Planet
+http://31.43.191.125:8080/restream/restream/4831
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/babytv.png" group-title="Canais de TV",Baby TV
+http://31.43.191.125:8080/restream/restream/4833
+#EXTINF:-1 group-title="Canais de TV",BandSports
+http://31.43.191.125:8080/restream/restream/4835
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/boomerang.png" group-title="Canais de TV",Boomerang
+http://31.43.191.125:8080/restream/restream/4836
+#EXTINF:-1 group-title="Canais de TV",Canal do Boi
+https://cdn-6.nxplay.com.br/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 group-title="Canais de TV",Canal FDR
+https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/off.png" group-title="Canais de TV",Canal OFF
+http://31.43.191.125:8080/restream/restream/4885
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/cartoonnetwork.png" group-title="Canais de TV",Cartoon Network
+http://31.43.191.125:8080/restream/restream/4837
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/cinemax.png" group-title="Canais de TV",Cinemax
+http://31.43.191.125:8080/restream/restream/4876
+#EXTINF:-1 group-title="Canais de TV",Cinturão Verde
+https://play.redecinturaoverde.com.br/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/combate.png" group-title="Canais de TV",Combate
+http://31.43.191.125:8080/restream/restream/4838
+#EXTINF:-1 group-title="Canais de TV",Cultura Fast
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoveryhomeandhealth.png" group-title="Canais de TV",Discovery Home & Health
+http://31.43.191.125:8080/restream/restream/4843
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoveryidx.png" group-title="Canais de TV",Discovery ID
+http://31.43.191.125:8080/restream/restream/4844
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoveryscience.png" group-title="Canais de TV",Discovery Science
+http://31.43.191.125:8080/restream/restream/4846
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoverytheater.png" group-title="Canais de TV",Discovery Theater
+http://31.43.191.125:8080/restream/restream/4847
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoverytlc.png" group-title="Canais de TV",Discovery TLC
+http://31.43.191.125:8080/restream/restream/4848
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoveryturbo.png" group-title="Canais de TV",Discovery Turbo
+http://31.43.191.125:8080/restream/restream/4849
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/discoveryworld.png" group-title="Canais de TV",Discovery World
+http://31.43.191.125:8080/restream/restream/4850
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/disneychannel.png" group-title="Canais de TV",Disney Channel
+http://31.43.191.125:8080/restream/restream/4851
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/disneyjr.png" group-title="Canais de TV",Disney Jr
+http://31.43.191.125:8080/restream/restream/4852
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/e.png" group-title="Canais de TV",E!
+http://31.43.191.125:8080/restream/restream/4853
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/espn2.png" group-title="Canais de TV",ESPN 2
+http://31.43.191.125:8080/restream/restream/4855
+#EXTINF:-1 group-title="Canais de TV",ESPN 4
+http://31.43.191.125:8080/restream/restream/4859
+#EXTINF:-1 group-title="Canais de TV",Extremo Oriental TV
+https://video05.logicahost.com.br/extremotv/extremotv/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",FailArmy Brazil
+https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/864f1ee3-d0a4-4b16-8b70-062b0d0ff8f6.webp" group-title="Canais de TV",Farol TV
+https://video05.logicahost.com.br/tvpontadoseixas/tvpontadoseixas/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/foxlife.png" group-title="Canais de TV",Fox Life
+http://31.43.191.125:8080/restream/restream/4858
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/foxsports3.png" group-title="Canais de TV",Fox Sports 2
+http://31.43.191.125:8080/restream/restream/4860
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/fx.png" group-title="Canais de TV",FX
+http://31.43.191.125:8080/restream/restream/4861
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/globonews.png" group-title="Canais de TV",GloboNews
+http://31.43.191.125:8080/restream/restream/4864
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/h2.png" group-title="Canais de TV",H2
+http://31.43.191.125:8080/restream/restream/4868
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/hbo1.png" group-title="Canais de TV",HBO
+http://31.43.191.125:8080/restream/restream/4869
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/hbo2.png" group-title="Canais de TV",HBO 2
+http://31.43.191.125:8080/restream/restream/4870
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/hbofamily.png" group-title="Canais de TV",HBO Family
+http://31.43.191.125:8080/restream/restream/4871
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/hboplus.png" group-title="Canais de TV",HBO Plus
+http://31.43.191.125:8080/restream/restream/4872
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/hbosignature.png" group-title="Canais de TV",HBO Signature
+http://31.43.191.125:8080/restream/restream/4873
+#EXTINF:-1 group-title="Canais de TV",HGTV
+http://31.43.191.125:8080/restream/restream/4842
+#EXTINF:-1 group-title="Canais de TV",Jornada nas Estrelas: Deep Space Nine
+https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b7430363-60f3-4ae5-84a4-4836d93aa4d1.webp" group-title="Canais de TV",Kanuca TV Brasil
+https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/lifetime.png" group-title="Canais de TV",Lifetime
+http://31.43.191.125:8080/restream/restream/4875
+#EXTINF:-1 group-title="Canais de TV",MBC Brasil TV
+https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/megapix.png" group-title="Canais de TV",Megapix
+http://31.43.191.125:8080/restream/restream/4877
+#EXTINF:-1 group-title="Canais de TV",MTV Biggest Pop BR
+https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/natgeowild.png" group-title="Canais de TV",Nat Geo Wild
+http://31.43.191.125:8080/restream/restream/4882
+#EXTINF:-1 group-title="Canais de TV",Nickelodeon Toons
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
+#EXTINF:-1 group-title="Canais de TV",O Encantador de Cães
+https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/paramountchannel.png" group-title="Canais de TV",Paramount Channel
+http://31.43.191.125:8080/restream/restream/4886
+#EXTINF:-1 group-title="Canais de TV",Petlovers TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Anime BR
+https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cine Romance
+https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cine Sucessos
+https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cozinha
+https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Ficção Científica
+https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Filmes Acao
+https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Filmes Aventura
+https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Kids Club
+https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Mistérios
+https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Novelas BR
+https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Paisagens por Stingray
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Séries Ação
+https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Séries Criminais
+https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Séries Drama
+https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Shows por Stingray
+https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/premiere2.png" group-title="Canais de TV",Premiere 2
+http://31.43.191.125:8080/restream/restream/4887
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/premiere3.png" group-title="Canais de TV",Premiere 3
+http://31.43.191.125:8080/restream/restream/4888
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/premiere5.png" group-title="Canais de TV",Premiere 5
+http://31.43.191.125:8080/restream/restream/4890
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/premiereclubes.png" group-title="Canais de TV",Premiere Clubes
+http://31.43.191.125:8080/restream/restream/4892
+#EXTINF:-1 group-title="Canais de TV",Pronto-Socorro: Histórias de Emergência
+https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
+#EXTINF:-1 group-title="Canais de TV",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",Rede Meio Norte
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
+#EXTINF:-1 group-title="Canais de TV",Rede NGT
+https://isaocorp.cloudecast.com/ngt/index.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/sony.png" group-title="Canais de TV",Sony Channel
+http://31.43.191.125:8080/restream/restream/4900
+#EXTINF:-1 group-title="Canais de TV",Sou TV
+https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/space.png" group-title="Canais de TV",Space
+http://31.43.191.125:8080/restream/restream/4901
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/sportv1.png" group-title="Canais de TV",SporTV 1
+http://31.43.191.125:8080/restream/restream/4902
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/sportv2.png" group-title="Canais de TV",SporTV 2
+http://31.43.191.125:8080/restream/restream/4903
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/sportv3.png" group-title="Canais de TV",SporTV 3
+http://31.43.191.125:8080/restream/restream/4904
+#EXTINF:-1 group-title="Canais de TV",Star Channel
+http://31.43.191.125:8080/restream/restream/4857
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/studiouniversal.png" group-title="Canais de TV",Studio Universal
+http://31.43.191.125:8080/restream/restream/4905
+#EXTINF:-1 group-title="Canais de TV",Super Marajoara
+https://tv02.zas.media:1936/supermarajoara/supermarajoara/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/syfy.png" group-title="Canais de TV",Syfy
+http://31.43.191.125:8080/restream/restream/4906
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/tbs.png" group-title="Canais de TV",TBS
+http://31.43.191.125:8080/restream/restream/4907
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/tcm.png" group-title="Canais de TV",TCM
+http://31.43.191.125:8080/restream/restream/4908
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/telecineaction.png" group-title="Canais de TV",Telecine Action
+http://31.43.191.125:8080/restream/restream/4909
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/telecinecult.png" group-title="Canais de TV",Telecine Cult
+http://31.43.191.125:8080/restream/restream/4910
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/telecinepipoca.png" group-title="Canais de TV",Telecine Pipoca
+http://31.43.191.125:8080/restream/restream/4912
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/telecinepremium.png" group-title="Canais de TV",Telecine Premium
+http://31.43.191.125:8080/restream/restream/4913
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/telecinetouch.png" group-title="Canais de TV",Telecine Touch
+http://31.43.191.125:8080/restream/restream/4914
+#EXTINF:-1 group-title="Canais de TV",The Pet Collective Brazil
+https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/tnt.png" group-title="Canais de TV",TNT
+http://31.43.191.125:8080/restream/restream/4915
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/tntseries.png" group-title="Canais de TV",TNT Séries
+http://31.43.191.125:8080/restream/restream/4916
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/tooncast.png" group-title="Canais de TV",Tooncast
+http://31.43.191.125:8080/restream/restream/4917
+#EXTINF:-1 group-title="Canais de TV",Trace Brazuca
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",Turma da Mônica
+https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Aldeia
+https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Alese
+https://tvalese.al.se.leg.br/hls/tvalese/index.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/86454128-ca12-419e-8fec-7f2826cb7b47.webp" group-title="Canais de TV",TV Avivando Nações
+https://video04.logicahost.com.br/tvavivandonacoes/tvavivandonacoes/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Brasil Oeste
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Cristal
+https://tv03.zas.media:1936/tvcristalto/tvcristalto/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Metrópole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b03e8036-8d0b-40b5-a3f5-e3662b8e5a7d.webp" group-title="Canais de TV",TV Notícias Agrículas
+https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagricolas/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/80e6dc17-807b-4293-9727-545ce328ac7d.png" group-title="Canais de TV",TV Onix
+https://tv02.zas.media:1936/tvonix/tvonix/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/af9b5d90-b9c4-484c-910b-e1a9f26403b9.png" group-title="Canais de TV",TV Plan
+https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/ratimbum.png" group-title="Canais de TV",TV Rá Tim Bum
+http://31.43.191.125:8080/restream/restream/4893
+#EXTINF:-1 group-title="Canais de TV",TVídeo News
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/universalchannel.png" group-title="Canais de TV",Universal Channel
+http://31.43.191.125:8080/restream/restream/4921
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/brazil/viva.png" group-title="Canais de TV",Viva
+http://31.43.191.125:8080/restream/restream/4922
+#EXTINF:-1 group-title="Canais de TV",Wording TV
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/bdfbd677-bf5c-4f97-bf94-ee7b4d29ff2b.png" group-title="Canais de TV",Xtreme TV
+https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV Cine Comédia
+https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+#EXTINF:-1 group-title="Canais de TV",Pluto TV História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 group-title="Canais de TV",Nick Jr. Club Pluto BR
+https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
+#EXTINF:-1 group-title="Canais de TV",TV Max
+https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
+#EXTINF:-1 group-title="Filmes e Séries",A Batalha de San Pietro
+https://archive.org/download/battle_of_san_pietro/battle_of_san_pietro_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Bela de Memphis
+https://archive.org/download/MemphisBelle/MemphisBelle_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Caminho de Bali
+https://archive.org/download/TheRoadToBali/ClassicCinemaOnline-road_to_bali.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Caveira Gritante
+https://archive.org/download/TheScreamingSkull_105/MoviePowderPresentsTheScreamingSkull.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Cidade de Abilene
+https://archive.org/download/AbileneTown/AbileneTown.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Estrada de Santa Fé
+https://archive.org/download/SantaFeTrail1940/SantaFeTrail1940.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Face Oculta
+https://archive.org/download/one-eyed-jacks-1961_202310/One%20Eyed%20Jacks%20%281961%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Marca do Zorro
+https://archive.org/download/the-mark-of-zorro-1920/The%20Mark%20Of%20Zorro%20%281920%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Mulher Vespa
+https://archive.org/download/TheWaspWoman1959/The-Wasp-Woman.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Noite dos Mortos-Vivos (Dublado)
+https://archive.org/download/anoitedosmortosvivos1968dublado/A%20Noite%20dos%20Mortos-Vivos%20%281968%29%20Dublado.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Pequena Loja de Horrores
+https://archive.org/download/the-little-shop-of-horrors-1960/The%20Little%20Shop%20of%20Horrors%20%281960%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",A Vida com o Pai
+https://archive.org/download/LifeWithFather/LifeWithFather.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Aço Azul
+https://archive.org/download/BlueSteel/BlueSteel.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Adeus às Armas
+https://archive.org/download/farewell_to_arms/farewell_to_arms.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Adolescentes do Espaço Sideral
+https://archive.org/download/TeenagersFromOuterSpace/TeenagersFromOuterSpace.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Alô, Alô, Carnaval
+https://archive.org/download/AlAllCarnavalAdemarGonzaga1936Comodia/Al%C3%B4%2C%20Al%C3%B4%2C%20Carnaval%20%28Ademar%20Gonzaga%2C%201936%2C%20Com%C3%A9dia%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",As Musaranhas Assassinas
+https://archive.org/download/thekillershrews1959scifihorror/The%20Killer%20Shrews%20%281959%29%20SCI-FI%20HORROR.mp4
+#EXTINF:-1 group-title="Filmes e Séries",As Viagens de Gulliver
+https://archive.org/download/gullivers-travels-1939-full-movie/Gulliver%27s%20Travels%20%281939%29%20%20Full%20Movie.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Assassinos do Espaço
+https://archive.org/download/Killers_from_Space_1954/Killers_from_Space_1954.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Atormentado
+https://archive.org/download/Tormented_861/MoviePowderPresentsTormented.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Brasilianas
+https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Carnaval no Fogo
+https://archive.org/download/CarnavalNoFogoWatsonMacedo1949/Carnaval%20no%20fogo%20%28Watson%20Macedo%2C%201949%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Carnival of Souls
+https://archive.org/download/CarnivalOfSouls1962/Carnival_of_Souls.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Charada
+https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Cyrano de Bergerac
+https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Daqui a Cem Anos
+https://archive.org/download/things-to-come-1936_202505/Things%20to%20Come%20%281936%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Dementia 13
+https://archive.org/download/dementia-13_202509/DVDVolume.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Detour
+https://archive.org/download/Detour1945_201808/Detour%20%281945%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Edifício Joelma — Incêndio
+https://archive.org/download/1974NFPADocumentaryIncendioOnTheJoelmaFireDisasterYouTube/1974%20NFPA%20Documentary%20Incendio%20on%20the%20Joelma%20Fire%20Disaster%20-%20YouTube.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Eegah
+https://archive.org/download/Eegah/Eegah.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Em Busca do Ouro
+https://archive.org/download/the-gold-rush-1925-tmdb962/The%20Gold%20Rush%20%281925%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Escravos do Desejo
+https://archive.org/download/humanbondage/HUMANBONDAGE.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Expresso do Horror
+https://archive.org/download/horror-express-1972_20250930/Horror%20Express%20%281972%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Feitos um para o Outro
+https://archive.org/download/made_for_each_other_film/made_for_each_other.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Foguete X-M
+https://archive.org/download/rocketship.-x-m.-1950/Rocketship%20X-M%20%281950%29/mp4/Rocketship.X-M.1950.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Ganga Bruta
+https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",House on Haunted Hill
+https://archive.org/download/the-house-on-haunted-hill/The%20House%20On%20Haunted%20Hill.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Irene, a Teimosa
+https://archive.org/download/MyManGodfrey1936/MyManGodfrey1936.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Jejum de Amor
+https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",João e o Pé de Feijão
+https://archive.org/download/jack-and-the-beanstalk-1952/Jack%20and%20the%20Beanstalk%20%281952%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Lagoa Santa
+https://archive.org/download/modulo-19-lagoa-santa-1937-ince/M%C3%B3dulo%2019%20-%20Lagoa%20Santa%20%281937%2C%20INCE%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Limite
+https://archive.org/download/limitemariopeixoto1931/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",McLintock!
+https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Metrópolis
+https://archive.org/download/metropolis-1927-trans-humanism-movie/Metropolis%20%2C%201927%20TransHumanism%20Movie.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Missão no Espaço
+https://archive.org/download/AssignmentOuterSpace/AssignmentOuterSpacePresentedByMoviePowder.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Mundo Desconhecido
+https://archive.org/download/UnknownWorld/UnknownWorld.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Nada é Sagrado
+https://archive.org/download/NothingSacred/NothingSacred.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Nosferatu (Legendado)
+https://archive.org/download/nosferatu1922legendadootimaqualidade/Nosferatu%20-%201922%20-%20Legendado%20%28%C3%93tima%20Qualidade%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Núpcias Reais
+https://archive.org/download/royal_wedding/royal_wedding.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Anjo e o Bandido
+https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Cadáver Desaparece
+https://archive.org/download/the-corpse-vanishes-1942/The%20Corpse%20Vanishes%20%281942%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Café — História e Penetração no Brasil
+https://archive.org/download/modulo-19-o-cafe-historia-e-penetracao-no-brasil-1958-ince/M%C3%B3dulo%2019%20-%20O%20caf%C3%A9%20-%20Hist%C3%B3ria%20e%20Penetra%C3%A7%C3%A3o%20no%20Brasil%20%281958%2C%20INCE%29.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Capitão Kidd
+https://archive.org/download/CaptainKidd_/CaptainKidd.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Castelo do Pesadelo
+https://archive.org/download/NightmareCastle/MoviePowderPresentsNightmareCastle.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Cérebro do Planeta Arous
+https://archive.org/download/the-brain-from-planet-arous-1957-sci-fi-feature/arous_drivein_v2_704x430_rf20.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Cérebro Que Não Queria Morrer
+https://archive.org/download/TheBrainThatWouldNotDie1962/TheBrainThatWouldNotDie1962.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Circo
+https://archive.org/download/the-circus-1928_202503/The%20Circus%201928.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Corcunda de Notre Dame
+https://archive.org/download/the-hunchback-of-notre-dame-1923/The%20Hunchback%20of%20Notre%20Dame%20%281923%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Descobrimento do Brasil
+https://archive.org/download/o-descobrimento-do-brasil-1937/O_Descobrimento_do_Brasil_%281937%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Ébrio
+https://archive.org/download/ObrioGildaAbreu1946Drama/O%20%C3%89brio%20%28Gilda%20Abreu%2C%201946%2C%20Drama%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Encouraçado Potemkin
+https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Estranho
+https://archive.org/download/the-stranger-1946/The%20Stranger%20%281946%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Fantasma da Ópera
+https://archive.org/download/the-phantom-of-the-opera-1925_202505/The%20Phantom%20of%20the%20Opera%20%281925%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Fantasma Invisível
+https://archive.org/download/invisible-ghost-1941/Invisible%20Ghost%20%281941%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Filho do Sheik
+https://archive.org/download/the-son-of-the-sheik-1926/The%20Son%20of%20the%20Sheik%20%281926%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Gabinete do Dr. Caligari
+https://archive.org/download/the-cabinet-of-dr-caligari-1920/The%20Cabinet%20of%20Dr%20Caligari%20%281920%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O General
+https://archive.org/download/the-general-1926_202406/The%20General%201926.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Grande Roubo do Trem
+https://archive.org/download/TheGreatTrainRobbery_555/TheGreatTrainRobbery.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Homem Mosca
+https://archive.org/download/safety-last-1923/safety%20last%201923.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Homem Transparente
+https://archive.org/download/The_Amazing_Transparent_Man/The_Amazing_Transparent_Man.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Inspetor Geral
+https://archive.org/download/the_inspector_general/the_inspector_general.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Ladrão de Bagdá
+https://archive.org/download/the-thief-of-bagdad-1924/The%20Thief%20of%20Bagdad%20%281924%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Livro da Selva
+https://archive.org/download/JungleBook/Jungle_Book.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Marinheiro de Água Doce
+https://archive.org/download/SteamboatBillJr_201411/Steamboat-Bill-Jr-v2.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Médico e o Monstro
+https://archive.org/download/dr_jekyll_and_mr_hyde/Dr.Jekyll.and.Mr.Hyde.1920.720p.BluRay.FLAC.x264-HaB.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Monstro Louco
+https://archive.org/download/mad_monster/mad_monster.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Morcego
+https://archive.org/download/the-bat-1959/The%20Bat%20%281959%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Morcego do Diabo
+https://archive.org/download/the-devil-bat-1940/The%20Devil%20Bat%20%281940%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Morcego Vampiro
+https://archive.org/download/TheVampireBat1933_68/TheVampireBat1933.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Mundo Perdido
+https://archive.org/download/the-lost-world-1925/The%20Lost%20World%20%281925%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Navegador
+https://archive.org/download/the-navigator/The%20Navigator.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Planeta Fantasma
+https://archive.org/download/ThePhantomPlanet/ThePhantomPlanetPresentedByMoviePowder.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Terror
+https://archive.org/download/TheTerror/TheTerror_512kb.mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Último Homem na Terra
+https://archive.org/download/the-last-man-on-earth-1964./The%20Last%20Man%20on%20Earth%201964..mp4
+#EXTINF:-1 group-title="Filmes e Séries",O Vampiro da Era Atômica
+https://archive.org/download/atom.-age.-vampire.-1960/Atom%20Age%20Vampire%20%281960%29/mp4/Atom.Age.Vampire.1960.ia.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Papai Noel Conquista os Marcianos
+https://archive.org/download/santa-claus-conquers-the-martians_202512/Watch%20Santa%20Claus%20Conquers%20the%20Martians%201964.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Plano 9 do Espaço Sideral
+https://archive.org/download/film-plan-9-from-outer-space/FILM---%20PLAN%209%20FROM%20OUTER%20SPACE.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Primeira Espaçonave em Vênus
+https://archive.org/download/the_first_spaceship_on_venus/First_Spaceship_on_Venus_ipod.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Reefer Madness
+https://archive.org/download/ReeferMadness_479/MoviePowderPresentsReeferMadness.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Robin Hood
+https://archive.org/download/RobinHood1922_201406/Robin-Hood-v2.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Sangue Mineiro
+https://archive.org/download/sangue-mineiro-humberto-mauro-1929/Sangue%20mineiro%20%28Humberto%20Mauro%2C%201929%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",São Paulo, a Sinfonia da Metrópole
+https://archive.org/download/SaoPauloASinfoniaDaMetropoleRudolfRexLustigEAdalbertoKemeny1929Documentario/S%C3%A3o%20Paulo%2C%20A%20Sinfonia%20da%20Metr%C3%B3pole%20%28Rudolf%20Rex%20Lustig%20e%20Adalberto%20Kemeny%2C%201929%2C%20Document%C3%A1rio%29.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Serenata do Amor
+https://archive.org/download/PennySerenade/PennySerenadePresentedByMoviePowder.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Sete Oportunidades
+https://archive.org/download/silent-seven-chances/Seven%20Chances.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Sherlock Jr.
+https://archive.org/download/silent-sherlock-jr-/Sherlock%20Jr..mp4
+#EXTINF:-1 group-title="Filmes e Séries",Vale da Vingança
+https://archive.org/download/VengeanceValley/VengeanceValley.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Viagem à Lua
+https://archive.org/download/ATripToTheMoon20Fps/TripToTheMoon20Fps.mp4
+#EXTINF:-1 group-title="Filmes e Séries",Zumbi Branco
+https://archive.org/download/White_Zombie_1932/White_Zombie.mp4
+#EXTINF:-1 group-title="Rádio",Rádio Alvorada do Sertão
+https://stm25.xcast.com.br:9524/
+#EXTINF:-1 group-title="Canais de TV",RPC TV Curitiba
+http://31.43.191.125:8080/restream/restream/4897
+#EXTINF:-1 group-title="Canais de TV",TV Pampa (RedeTV)
+https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
+#EXTINF:-1 group-title="Canais de TV",SBT Interior
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
